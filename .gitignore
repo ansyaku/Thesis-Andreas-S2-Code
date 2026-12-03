@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+
+# Dynare / MATLAB generated output
++*/
+*_results.mat
+*.log
+*.asv
